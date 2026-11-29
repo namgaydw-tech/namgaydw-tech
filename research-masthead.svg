@@ -1,17 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="370" viewBox="0 0 1200 370" role="img" aria-labelledby="title desc">
-<title id="title">Namgay D Wangchuk — Research and engineering</title><desc id="desc">Dark editorial masthead with abstract machine learning graph, technical typography and lime accents.</desc>
-<defs><pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#28333A" stroke-width=".6"/></pattern><linearGradient id="bg"><stop stop-color="#10151B"/><stop offset="1" stop-color="#18252A"/></linearGradient><radialGradient id="halo"><stop stop-color="#BBE98B" stop-opacity=".15"/><stop offset="1" stop-color="#BBE98B" stop-opacity="0"/></radialGradient></defs>
-<rect x=".5" y=".5" width="1199" height="369" rx="12" fill="url(#bg)" stroke="#36464D"/>
-<path d="M730 1H1187Q1199 1 1199 13V357Q1199 369 1187 369H730Z" fill="url(#grid)" opacity=".7"/>
-<circle cx="972" cy="181" r="185" fill="url(#halo)"/>
-<g fill="none" stroke="#7F9C91" stroke-width=".9" opacity=".65"><circle cx="973" cy="177" r="131" stroke-dasharray="2 6"/><circle cx="973" cy="177" r="107"/><ellipse cx="973" cy="177" rx="162" ry="63" transform="rotate(-35 973 177)"/><ellipse cx="973" cy="177" rx="162" ry="63" transform="rotate(35 973 177)"/><ellipse cx="973" cy="177" rx="50" ry="132"/><path d="M841 177H1105M973 45V309M876 84L1070 270M876 270L1070 84" stroke-dasharray="4 6"/></g>
-<g fill="none" stroke="#BBE98B" stroke-width="1.2" opacity=".7"><path d="M858 147L920 92 998 119 1071 83 1103 176 1050 245 964 275 879 239 858 147 998 119 1050 245 920 92 964 275 1103 176 879 239 1071 83"/><path d="M858 147L973 177 1071 83M879 239L973 177 1103 176M920 92L973 177 964 275"/></g>
-<g fill="#BBE98B"><circle cx="858" cy="147" r="4"/><circle cx="920" cy="92" r="4"/><circle cx="998" cy="119" r="3"/><circle cx="1071" cy="83" r="4"/><circle cx="1103" cy="176" r="4"/><circle cx="1050" cy="245" r="4"/><circle cx="964" cy="275" r="4"/><circle cx="879" cy="239" r="4"/><circle cx="973" cy="177" r="9"/></g><circle cx="973" cy="177" r="18" stroke="#BBE98B" fill="none" stroke-width="1.2"/>
-<g font-family="monospace" font-size="13" letter-spacing="2" fill="#BBE98B"><text x="47" y="50">INDEPENDENT RESEARCH PORTFOLIO</text><text x="1152" y="50" text-anchor="end">FIG. 01 / GRAPH</text></g>
-<path d="M47 71H707" stroke="#42514E"/>
-<g fill="#F1F5F6" font-family="Arial, Helvetica, sans-serif" font-weight="700" letter-spacing="-1.5"><text x="44" y="143" font-size="57">NAMGAY D</text><text x="44" y="207" font-size="64">WANGCHUK</text></g>
-<text x="47" y="245" fill="#BBE98B" font-size="23" font-family="Arial, Helvetica, sans-serif" font-weight="600" letter-spacing=".3">AI/ML RESEARCH &amp; ENGINEERING</text>
-<text x="48" y="276" fill="#B6C2CD" font-size="16" font-family="Arial, Helvetica, sans-serif">Machine learning systems / Applied AI / Intelligent architectures</text>
-<path d="M47 300H707" stroke="#42514E"/>
-<g fill="#9DAEB5" font-size="13" font-family="monospace" letter-spacing=".7"><text x="48" y="331">JAIN UNIVERSITY  /  UNDERGRADUATE RESEARCHER</text><text x="1152" y="331" text-anchor="end">RESEARCH → SYSTEMS → EVIDENCE</text></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-labelledby="title desc">
+<title id="title">Namgay D Wangchuk — AI/ML research and systems engineering</title>
+<desc id="desc">Minimal graphite research portfolio masthead with a schematic neural computation graph.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10151d"/><stop offset="1" stop-color="#19232e"/></linearGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#293644" stroke-width=".7"/></pattern>
+</defs>
+<rect x="1" y="1" width="1198" height="268" rx="10" fill="url(#bg)" stroke="#3b4958"/>
+<rect x="830" y="1" width="369" height="268" rx="10" fill="url(#grid)"/>
+<path d="M32 20H112M32 20V64M1168 250H1088M1168 250V206" stroke="#a9e1c6" stroke-width="2" fill="none"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="53" y="48" font-size="13" letter-spacing="3" fill="#a9e1c6">RESEARCH / SYSTEMS / INTELLIGENCE</text>
+<text x="50" y="111" font-size="51" font-weight="700" letter-spacing="-1.4" fill="#f1f5f9">NAMGAY D WANGCHUK</text>
+<text x="53" y="148" font-size="22" font-weight="600" fill="#c5d4e3">AI/ML research &amp; systems engineering</text>
+<path d="M53 173H777" stroke="#455363"/>
+<text x="53" y="201" font-size="15" fill="#aab9c8">Model architectures · Empirical evaluation · Local and cloud inference</text>
+<text x="53" y="234" font-size="13" letter-spacing=".8" fill="#a9e1c6">UNDERGRADUATE RESEARCHER  /  BENGALURU, INDIA</text>
+</g>
+<g stroke="#75899b" opacity=".65" fill="none" stroke-width="1.1">
+<path d="M862 70L940 54M862 70L940 134M862 70L940 214M862 134L940 54M862 134L940 134M862 134L940 214M862 198L940 54M862 198L940 134M862 198L940 214M940 54L1026 94M940 54L1026 174M940 134L1026 94M940 134L1026 174M940 214L1026 94M940 214L1026 174M1026 94L1114 134M1026 174L1114 134"/>
+</g>
+<path d="M862 70L940 134L1026 94L1114 134" stroke="#a9e1c6" stroke-width="2.2" fill="none"/>
+<g fill="#19232e" stroke="#9aaec2" stroke-width="1.5">
+<circle cx="862" cy="70" r="6"/><circle cx="862" cy="134" r="6"/><circle cx="862" cy="198" r="6"/>
+<circle cx="940" cy="54" r="8"/><circle cx="940" cy="134" r="8"/><circle cx="940" cy="214" r="8"/>
+<circle cx="1026" cy="94" r="8"/><circle cx="1026" cy="174" r="8"/>
+</g><g fill="#a9e1c6"><circle cx="862" cy="70" r="4"/><circle cx="940" cy="134" r="5"/><circle cx="1026" cy="94" r="5"/><circle cx="1114" cy="134" r="8"/></g>
+<circle cx="1114" cy="134" r="17" fill="none" stroke="#a9e1c6" stroke-width="1"/>
 </svg>
