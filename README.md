@@ -62,7 +62,7 @@ Adversarial Multi-Agent Reasoning for Confirmation-Bias Mitigation in Pediatric 
 **ICEAMST 2026** · Accepted for oral presentation and publication  
 NEURO PREDICT SYS: Evidence-Grounded Multimodal ML for Neurological Disease Prediction and Integrated CDS
 
-**IIT Kanpur** · Incoming RISE Research Intern  
+**IIT Kanpur** · IIT RISE Research Intern  
 Proposed research direction: computational metacognition in AI.
 
 ## Research engineering practice
