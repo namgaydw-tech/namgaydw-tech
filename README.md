@@ -37,15 +37,17 @@ functional, reproducible engineering systems.
 
 ## Selected Research & Engineering Projects
 
-| Project | Research Area |
-|---|---|
-| ForgePath AI | AI-assisted manufacturing and graph neural networks |
-| CardioVision AI | Explainable cardiovascular risk prediction |
-| [CyberSLM](https://github.com/namgaydw-tech/CyberSLM) | Small language model development for cybersecurity |
-| [NEURO PREDICT SYS](https://github.com/namgaydw-tech/NEURO) | Multimodal neurological intelligence |
-| Multi-Agent Diagnostic AI | Adversarial reasoning and confirmation-bias mitigation |
-| [AYEVA](https://github.com/namgaydw-tech/AYEVA) | Retrieval-augmented regulatory intelligence |
-| TECH-GMC Research Assistant | GitHub API integration and research automation |
+| Project | Research Area | Repository Access |
+|---|---|---|
+| [ForgePath AI](https://github.com/namgaydw-tech/AI-Assisted-Process-Planning-and-Routing-Chart-Generation) | AI-assisted manufacturing and graph neural networks | Private |
+| [CardioVision AI](https://github.com/namgaydw-tech/Cardiovascular-Risk-Visualization-Prediction) | Explainable cardiovascular risk prediction | Private |
+| [CyberSLM](https://github.com/namgaydw-tech/CyberSLM) | Small language model development for cybersecurity | Public |
+| [NEURO PREDICT SYS](https://github.com/namgaydw-tech/NEURO) | Multimodal neurological intelligence | Public |
+| [Multi-Agent Diagnostic AI](https://github.com/namgaydw-tech/Multiagent-ai) | Adversarial reasoning and confirmation-bias mitigation | Private |
+| [AYEVA](https://github.com/namgaydw-tech/AYEVA) | Retrieval-augmented regulatory intelligence | Public |
+| TECH-GMC Research Assistant | GitHub API integration and research automation | Local prototype |
+
+Private repository links require authorized GitHub access.
 
 ## Research Manuscripts
 
