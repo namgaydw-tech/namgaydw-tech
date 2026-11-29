@@ -65,9 +65,13 @@ NEURO PREDICT SYS: Evidence-Grounded Multimodal ML for Neurological Disease Pred
 **IIT Kanpur** · Incoming RISE Research Intern  
 Proposed research direction: computational metacognition in AI.
 
-## Engineering practice
+## Research engineering practice
 
-Model development, leakage-aware evaluation, calibration, ablation studies, model serving, local inference and deployment verification.
+<img src="./assets/research-pipeline.svg" alt="Research engineering workflow: formulate, curate, develop, evaluate, engineer and validate" width="100%"/>
+
+**[Research evidence & reproducibility index](./RESEARCH-EVIDENCE.md)** — experiment reports, project architecture, setup instructions, evaluation limitations and existing CI configuration.
+
+[CyberSLM evaluation report](https://github.com/namgaydw-tech/CyberSLM/blob/main/reports/cyberslm_35m_structured_accuracy_v1.md) · [Air Quality dataset](https://huggingface.co/datasets/namgaydw-ai/Air_quality)
 
 **Affiliations:** International Association of Engineers (IAENG) · GitHub Developer Program.
 
