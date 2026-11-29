@@ -1,121 +1,77 @@
-<!-- Profile README · namgaydw-tech -->
 <p align="center">
-  <img src="assets/research-masthead.svg" alt="Namgay D Wangchuk — AI research and machine learning systems" width="100%" />
+  <img src="./research-masthead.svg" width="100%" alt="Namgay D Wangchuk — AI/ML research and systems engineering" />
 </p>
 
 <p align="center">
-  <a href="https://portfolio-wangchuk.vercel.app/">Portfolio ↗</a> &nbsp; / &nbsp;
-  <a href="https://www.linkedin.com/in/namgay-d-wangchuk-618761379/">LinkedIn ↗</a> &nbsp; / &nbsp;
-  <a href="https://orcid.org/0009-0002-1759-1284">ORCID ↗</a> &nbsp; / &nbsp;
-  <a href="mailto:namgaydw@gmail.com">Contact ↗</a>
+  <a href="https://portfolio-wangchuk.vercel.app/">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/namgay-d-wangchuk-618761379/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://orcid.org/0009-0002-1759-1284">ORCID</a> &nbsp;·&nbsp;
+  <a href="https://huggingface.co/namgaydw-ai">Hugging Face</a> &nbsp;·&nbsp;
+  <a href="mailto:namgaydw@gmail.com">Contact</a>
 </p>
 
-## Research statement
+I am an undergraduate AI/ML researcher at **JAIN (Deemed-to-be University)** and an incoming **RISE research intern at IIT Kanpur**. I investigate machine learning architectures, reasoning systems and domain-specific intelligence, and build software that brings those experiments into usable research prototypes.
 
-I am an undergraduate AI/ML researcher at **JAIN (Deemed-to-be University)**, working across machine learning, intelligent software systems and interdisciplinary engineering. My interest lies in the complete research-to-system pipeline: problem formulation, model architecture, empirical evaluation, inference and software integration.
+My interests span **language models, multi-agent reasoning, graph learning, explainability and efficient inference**. I am open to technical internships and research collaboration.
 
-**Incoming RISE Research Intern, IIT Kanpur** · International Association of Engineers member · GitHub Developer Program member
+## 01 / Selected systems
 
-> A model is only one component of an intelligent system. Its evidence, limitations, reproducibility and deployment matter just as much.
+| Research system | Engineering and experimental focus |
+| :--- | :--- |
+| **ForgePath AI** · Restricted | GraphSAGE machining-feature face classification on B-Rep CAD geometry; local manufacturing workstation and process-planning research. |
+| **[CyberSLM](https://github.com/namgaydw-tech/CyberSLM)** | Scratch-built 35.2M-parameter decoder-only model, local training, GGUF export, inference parity and structured cybersecurity QA experiments. |
+| **CardioVision AI** · Restricted | Coronary risk modeling, calibration, TreeSHAP explanations and interactive anatomical visualization. |
+| **[NEURO PREDICT SYS](https://github.com/namgaydw-tech/NEURO)** | Neurological ML research, multimodal workflows, group-aware evaluation and clinical decision-support prototype. |
+| **Adversarial Multi-Agent AI** · Restricted | Experimental investigation of confirmation bias and diagnostic anchoring with information-isolated agents. |
+| **[AYEVA](https://github.com/namgaydw-tech/AYEVA)** | Multilingual retrieval-augmented regulatory and intellectual-property advisory prototype. |
+| **[Air Quality SLM](https://github.com/namgaydw-tech/SLM-model-training-on-air-quality-dataset)** | Domain-specific sensor-to-text dataset preparation and regression baselines; SLM training and evaluation in progress. |
 
-## Research landscape
+Restricted projects are listed for research context; their source code is not publicly accessible. Healthcare and cybersecurity projects are experimental, not validated clinical or production-security tools.
 
-```text
-                   RESEARCH QUESTION
-                           │
-            ┌──────────────┴──────────────┐
-       MODEL RESEARCH               SYSTEM ENGINEERING
-            │                              │
-       SLMs / LLMs                   APIs / interfaces
-       Multi-agent AI                Local & cloud inference
-       Graph learning                Deployment & validation
-       Multimodal ML                 Reproducible workflows
-            │                              │
-            └──────────────┬───────────────┘
-                    EMPIRICAL EVIDENCE
-```
+## 02 / Research record
 
-Current interests: computational metacognition, adversarial reasoning, language model architectures, graph representation learning, explainable AI and domain-specific intelligent systems.
+**ICIDA 2026 — Accepted for oral presentation**  
+Adversarial Multi-Agent Reasoning for Confirmation-Bias Mitigation in Pediatric Diagnostic AI
 
-## Selected work
+**ICEAMST 2026 — Accepted for oral presentation and publication**  
+NEURO PREDICT SYS: Evidence-Grounded Multimodal ML for Neurological Disease Prediction and Integrated CDS
 
-| System / research | Technical direction | Access |
-| :--- | :--- | :--- |
-| **ForgePath AI** | B-Rep topology, GraphSAGE, CAD processing and manufacturing workflows | Private research |
-| **[CyberSLM](https://github.com/namgaydw-tech/CyberSLM)** | Scratch-built 35.2M-parameter decoder-only model; local inference and evidence-grounded cybersecurity experiments | Public |
-| **CardioVision AI** | Cardiovascular risk modeling, TreeSHAP, model evaluation and interactive 3D anatomy | Private research |
-| **[NEURO PREDICT SYS](https://github.com/namgaydw-tech/NEURO)** | Neurological prediction research, multimodal workflows and clinical decision-support prototype | Public |
-| **Multi-Agent Diagnostic AI** | Adversarial multi-agent reasoning for confirmation-bias mitigation | Private research |
-| **[AYEVA](https://github.com/namgaydw-tech/AYEVA)** | Retrieval-augmented regulatory and intellectual-property intelligence | Public |
-| **[Air Quality SLM](https://github.com/namgaydw-tech/SLM-model-training-on-air-quality-dataset)** | Domain-specific language model experimentation | Public |
-| **TECH-GMC Research Assistant** | GitHub App authentication, installation tokens and repository analytics | Local prototype |
+**IIT Kanpur — Incoming RISE Research Intern**  
+Research direction: computational metacognition in AI.
 
-Healthcare and cybersecurity systems are research prototypes, not clinically validated diagnostic or production security tools.
+Accepted manuscripts are not yet listed as published articles.
 
-## Technical stack
+## 03 / Technology stack
 
-Tools and languages used in projects and research; the icons indicate practical exposure, not a proficiency ranking.
-
-**Languages & scripting**
-
-<img src="https://skillicons.dev/icons?i=python,js,ts,html,css,powershell&amp;theme=dark" alt="Python, JavaScript, TypeScript, HTML, CSS, PowerShell" height="48" />
-
-SQL · Windows CMD · LaTeX
-
-**Modeling, data & accelerated computing**
-
-<img src="https://skillicons.dev/icons?i=pytorch,sklearn&amp;theme=dark" alt="PyTorch and scikit-learn" height="48" />
-
-<img src="https://img.shields.io/badge/NumPy-20252D?style=flat-square&amp;logo=numpy&amp;logoColor=white" alt="NumPy" /> <img src="https://img.shields.io/badge/pandas-20252D?style=flat-square&amp;logo=pandas&amp;logoColor=white" alt="pandas" /> <img src="https://img.shields.io/badge/Hugging%20Face-20252D?style=flat-square&amp;logo=huggingface" alt="Hugging Face" /> <img src="https://img.shields.io/badge/CUDA-20252D?style=flat-square&amp;logo=nvidia" alt="CUDA" />
-
-Transformers · GraphSAGE · XGBoost · LightGBM · CatBoost · SHAP · Matplotlib · JupyterLab
-
-**Software systems & interfaces**
-
-<img src="https://skillicons.dev/icons?i=fastapi,react,nodejs,vite,threejs,sqlite,supabase&amp;theme=dark" alt="FastAPI, React, Node.js, Vite, Three.js, SQLite, Supabase" height="48" />
-
-REST APIs · Streamlit · Tauri · PWA · OpenCascade · CuraEngine
-
-**Deployment, version control & local inference**
-
-<img src="https://skillicons.dev/icons?i=git,github,githubactions,vercel,linux,windows&amp;theme=dark" alt="Git, GitHub, GitHub Actions, Vercel, Linux and Windows" height="48" />
-
-Hugging Face Hub · Ollama · LM Studio · GGUF · WSL · CI workflows · local inference · protected cloud previews
-
-**Development & research environment**
-
-<img src="https://skillicons.dev/icons?i=vscode,pycharm,latex&amp;theme=dark" alt="Visual Studio Code, PyCharm and LaTeX" height="48" />
-
-Overleaf · JupyterLab · experiment tracking and reproducibility
+<table>
+<tr><td width="165"><b>Languages</b></td><td><img src="https://skillicons.dev/icons?i=python,js,ts,html,css,powershell&amp;theme=dark&amp;perline=8" alt="Python, JavaScript, TypeScript, HTML, CSS and PowerShell" height="42"/><br/>SQL · Windows command line · LaTeX</td></tr>
+<tr><td><b>Machine learning</b></td><td><img src="https://skillicons.dev/icons?i=pytorch,sklearn&amp;theme=dark" alt="PyTorch and scikit-learn" height="42"/><br/>Transformers · GraphSAGE · SHAP · LightGBM · NumPy · pandas · CUDA</td></tr>
+<tr><td><b>Application systems</b></td><td><img src="https://skillicons.dev/icons?i=fastapi,react,nodejs,vite,threejs,sqlite,supabase&amp;theme=dark&amp;perline=8" alt="FastAPI, React, Node.js, Vite, Three.js, SQLite and Supabase" height="42"/><br/>REST APIs · Streamlit · Tauri · PWA</td></tr>
+<tr><td><b>Deployment &amp; infrastructure</b></td><td><img src="https://skillicons.dev/icons?i=git,github,githubactions,vercel,linux,windows&amp;theme=dark&amp;perline=8" alt="Git, GitHub, GitHub Actions, Vercel, Linux and Windows" height="42"/><br/>Hugging Face Hub · Ollama · LM Studio · GGUF · WSL · local inference</td></tr>
+<tr><td><b>Research &amp; development</b></td><td><img src="https://skillicons.dev/icons?i=vscode,pycharm,latex&amp;theme=dark" alt="VS Code, PyCharm and LaTeX" height="42"/><br/>JupyterLab · Overleaf · OpenCascade · CuraEngine · Matplotlib</td></tr>
+</table>
 
 <details>
-<summary><b>Currently exploring</b> — game development and native systems</summary>
-<br />
-<img src="https://skillicons.dev/icons?i=unity,cs,rust&amp;theme=dark" alt="Unity, C sharp and Rust" height="48" />
-<br />
-Unity · C# · Rust — learning and experimentation.
+<summary>Additional areas of exploration</summary>
+<br/>
+<img src="https://skillicons.dev/icons?i=unity,cs,rust&amp;theme=dark" alt="Unity, C sharp and Rust" height="42"/><br/>
+Game development and native application systems — learning and experimentation.
 </details>
 
-## Research record
+## 04 / Research engineering practice
 
-| Manuscript | Status |
-| :--- | :--- |
-| Adversarial Multi-Agent Reasoning for Confirmation-Bias Mitigation in Pediatric Diagnostic AI | ICIDA 2026 · Accepted for oral presentation |
-| NEURO PREDICT SYS: Evidence-Grounded Multimodal ML for Neurological Disease Prediction and Integrated CDS | ICEAMST 2026 · Accepted for oral presentation and publication |
+**Model development** — dataset curation, architecture experiments, model training, calibration and ablations.  
+**Evaluation** — leakage-aware splitting, baseline comparisons, error analysis and reproducible experiment records.  
+**Systems** — API integration, local inference, model serving, interactive interfaces and deployment verification.
 
-Accepted manuscripts are not represented as published articles. See [ORCID](https://orcid.org/0009-0002-1759-1284) for my research identity.
+I also built a private GitHub App, **TECH-GMC Research Assistant**, with RSA/JWT authentication, installation tokens and repository metadata retrieval.
 
-## Development activity
+## 05 / Professional affiliations
 
-<p align="center">
-  <a href="https://github.com/namgaydw-tech?tab=overview"><img src="https://streak-stats.demolab.com/?user=namgaydw-tech&amp;background=10151B&amp;border=303B45&amp;stroke=46545F&amp;ring=BBE98B&amp;fire=BBE98B&amp;currStreakNum=EAF1F5&amp;sideNums=EAF1F5&amp;currStreakLabel=BBE98B&amp;sideLabels=B6C2CD&amp;dates=9AAAB6&amp;border_radius=6" alt="GitHub contribution streak statistics" width="650" /></a>
-</p>
+International Association of Engineers (IAENG) · GitHub Developer Program
 
-[View contribution history ↗](https://github.com/namgaydw-tech?tab=overview) &nbsp; / &nbsp; [Browse public repositories ↗](https://github.com/namgaydw-tech?tab=repositories)
+[GitHub contribution history](https://github.com/namgaydw-tech?tab=overview) · [Public repositories](https://github.com/namgaydw-tech?tab=repositories)
 
 ---
 
-**TECH-GMC / Long-term research initiative**  
-Exploring AI, cybersecurity and intelligent engineering systems with the long-term goal of contributing to technology development in Bhutan.
-
-<sub>Open to research collaboration, technical internships and interdisciplinary engineering. Technology icons: <a href="https://github.com/tandpfun/skill-icons">Skill Icons</a> and <a href="https://shields.io/">Shields.io</a>. Activity card: <a href="https://github.com/DenverCoder1/github-readme-streak-stats">GitHub Readme Streak Stats</a>.</sub>
+<sub>Technology logos: <a href="https://github.com/tandpfun/skill-icons">Skill Icons</a>. </sub>
